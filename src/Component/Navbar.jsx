@@ -13,16 +13,16 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 w-full z-50 bg-black transition-all duration-500 ${
-        scrolled ? 'h-16' : 'h-20'
+        scrolled ? 'h-14 md:h-16' : 'h-16 md:h-20'
       }`}
     >
-      <div className="h-full flex items-center justify-center">
+      <div className="h-full flex items-center justify-center px-4">
         <a href="/" className="flex items-center justify-center">
           <img
             src={logo}
             alt="AVATR"
             className={`w-auto object-contain transition-all duration-500 ${
-              scrolled ? 'h-10' : 'h-14'
+              scrolled ? 'h-8 md:h-10' : 'h-10 md:h-14'
             }`}
           />
         </a>
